@@ -6,4 +6,5 @@
 
 --> learning how to be the intern that stands out 
 --> base to AI and Machine Learning 
+--> Internship starts in 4 days
 
